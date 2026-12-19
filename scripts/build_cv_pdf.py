@@ -66,7 +66,12 @@ def links(d) -> str:
 def pub_item(p) -> str:
     vol = f" {inline(p['volume'])}" if p.get("volume") else ""
     return (f"<li>{inline(p['authors'])}. ({p['year']}). {inline(p['title'])}. "
-            f"<i>{inline(p['venue'])}</i>{vol}.{links(p.get('links'))}</li>")
+            f"<i>{inline(p['venue'])}</i>{vol}.{links(web_only(p.get('links')))}</li>")
+
+
+def web_only(d):
+    """Publications show only the [web] link; code and data links stay in the YAML."""
+    return {"web": d["web"]} if d and d.get("web") else None
 
 
 def render(cv: dict) -> str:

@@ -1,3 +1,3 @@
-{{ include.p.authors | replace: "Son S", "Son, S." }} ({{ include.p.year }}).{% include cv/links.html links=include.p.links %}<br>
+{{ include.p.authors | replace: "Son S", "Son, S." }} ({{ include.p.year }}).{% if include.p.links.web %} [[web]]({{ include.p.links.web }}){% endif %}<br>
 {{ include.p.title }}.<br>
 *{{ include.p.venue }}*{% if include.p.volume %} {{ include.p.volume }}{% endif %}<br>
