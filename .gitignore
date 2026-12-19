@@ -17,3 +17,6 @@ vendor/
 
 # custom
 *.bat
+
+# CV build preview
+files/cv_print.html

@@ -1,0 +1,196 @@
+# Single source for the CV. The CV, Publications and Presentations pages and
+# the PDF (files/SangkyuSon_CV.pdf) are all built from this file.
+# Text fields may use **bold** and *italic*.
+
+profile:
+  name: Sangkyu Son
+  degree: PhD
+  orcid: 0009-0007-3868-3520
+  title: Postdoctoral Associate
+  department: Department of Neurosurgery
+  institution: Baylor College of Medicine
+  location: Houston, TX, USA
+  email: Sangkyu.Son@bcm.edu
+  homepage: https://sangkyuson.github.io
+  scholar: https://scholar.google.co.kr/citations?user=NYCkQZAAAAAJ&hl=en
+
+education:
+  - institution: Sungkyunkwan University
+    degree: Ph.D.
+    dates: 09/2022 to 08/2026
+    field: Biomedical Engineering
+    note: Neuroscience track
+    advisor: Seng Bum Michael Yoo
+    advisor_url: https://myoolab.com/
+  - institution: Sungkyunkwan University
+    degree: M.S.E.
+    dates: 09/2018 to 02/2021
+    field: Biomedical Engineering
+    note: Neuroscience track
+    advisor: Joonyeol Lee
+    advisor_url: https://semoconlab.com/
+  - institution: Sungkyunkwan University
+    degree: B.A.
+    dates: 03/2011 to 02/2015
+    field: Psychology and Philosophy
+    note: magna cum laude
+
+positions:
+  - years: 2026 to present
+    title: Postdoctoral Associate
+    place: Department of Neurosurgery, Baylor College of Medicine
+    detail: "Advisor: Sameer A. Sheth (from 11/2026)"
+    url: https://www.bcm.edu/research/faculty-labs/functional-and-cognitive-neurophysiology-laboratory
+  - years: 2021 to 2022
+    title: Researcher
+    place: Center for Neuroscience Imaging Research, Institute for Basic Science
+    detail: "Advisor: Joonyeol Lee (03/2021 to 08/2022)"
+
+publications:
+  peer_reviewed:
+    - authors: "**Son S**, Yoo SBM"
+      year: 2026
+      title: Selective observation following betrayal shapes the social inference landscape
+      venue: PLOS Computational Biology
+      links:
+        web: https://doi.org/10.1371/journal.pcbi.1014200
+        code: https://github.com/SangkyuSon/socialObservationHysteresis
+        data: https://doi.org/10.5281/zenodo.17986013
+    - authors: "**Son S**, Kang H, Kim HR, Shim WM, Lee J"
+      year: 2025
+      title: Dynamic neural compensation for distorted orientation perception in chronic astigmatism
+      venue: iScience
+      links:
+        web: https://doi.org/10.1016/j.isci.2025.113518
+        code: https://github.com/SangkyuSon/astigEEG
+        data: https://doi.org/10.5281/zenodo.15833926
+    - authors: "Ha LJ, Yeo HG, Kim YG, ..., **Son S**, Yoo SBM, ..., Lee Y, Choi HJ"
+      year: 2024
+      title: Hypothalamic neuronal activation in non-human primates drives naturalistic goal-directed eating behavior
+      venue: Neuron
+      volume: 112(13):2218-2230
+      links:
+        web: https://www.cell.com/neuron/fulltext/S0896-6273(24)00236-8
+    - authors: "**Son S**, Moon J, Kim YJ, Kang MS, Lee J"
+      year: 2023
+      title: Frontal-to-visual information flow explains predictive motion tracking
+      venue: NeuroImage
+      links:
+        web: https://doi.org/10.1016/j.neuroimage.2023.119914
+        code: https://www.dropbox.com/sh/deyj5j6g4t5gmt4/AACRYR_T61edemU_48l8d03ta?dl=0
+    - authors: "**Son S**, Shim WM, Kang H, Lee J"
+      year: 2022
+      title: Automatic compensation enhances the orientation perception in chronic astigmatism
+      venue: Scientific Reports
+      links:
+        web: https://www.nature.com/articles/s41598-022-07788-y
+    - authors: "**Son S**, Moon J, Kang H, Kim YJ, Lee J"
+      year: 2021
+      title: Induced astigmatism biases the orientation information represented in multivariate electroencephalogram activities
+      venue: Human Brain Mapping
+      links:
+        web: https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.25550
+        code: https://www.dropbox.com/sh/o1jg74rw3sdqx1g/AACQjgXq0TZWrCnkTM7bsgsga?dl=0
+  preprints:
+    - authors: "**Son S**, Wang MZ, Hayden BY, Yoo SBM"
+      year: 2024
+      title: State-dependent online reactivations for different learning strategies in foraging
+      venue: bioRxiv
+      links:
+        web: https://www.biorxiv.org/content/10.1101/2024.03.25.586512v1
+        code: https://github.com/SangkyuSon/VRmaze
+    - authors: "**Son S**, Lee J, Kwon O, Kim YJ"
+      year: 2021
+      title: Effect of spatiotemporally changing environment on serial dependence in ensemble representations
+      venue: bioRxiv
+      links:
+        web: https://www.biorxiv.org/content/10.1101/2021.11.30.470662v1.full
+
+presentations:
+  conference:
+    - meeting: SfN 2025, poster / Human Single Neuron 2025, poster
+      year: 2025
+      title: Rapid sequence learning through adaptive feedback control in human hippocampus
+      links:
+        poster: https://drive.google.com/file/d/1iae668oTUNmEw1dbXl_aiVVZsX7DYFQE/view?usp=sharing
+    - meeting: Neuronal and Glial Functions 2025, poster
+      year: 2025
+      title: One-shot sequence learning through adaptive feedback control in human hippocampus
+    - meeting: CCN, poster
+      year: 2025
+      title: Where you look in the past biases your social inference
+      award: Travel Award
+      links:
+        abstract: https://2025.ccneuro.org/abstract_pdf/Son_2025_Where_look_past_biases_social_inference.pdf
+    - meeting: COSYNE, poster
+      year: 2025
+      title: Emergence of categorical behaviors from the blended dynamics during virtual foraging
+      links:
+        poster: https://drive.google.com/file/d/1qt6dWvYx2divb1lVxhfRFGhSgXntEaSQ/view?usp=sharing
+    - meeting: CCN, poster
+      year: 2024
+      title: Mixture of multiple dynamics underpins categorical behavioral states in virtual foraging
+      links:
+        poster: https://drive.google.com/file/d/1PKWZXMNxkJwP_Z3njse5SY9RPEKfbQRe/view?usp=sharing
+    - meeting: Gordon Research Conference on Frontal Cortex, poster
+      year: 2024
+      title: Change of initial decision by re-evaluation for optimal navigation
+      award: Early Career Award
+      links:
+        poster: https://drive.google.com/file/d/1PLDdTS4kiPkgLBM-bWtMygCC5T4ZLwaX/view?usp=sharing
+    - meeting: SfN, poster
+      year: 2022
+      title: The brain optimizes perception in astigmatism through compensatory gain modulation
+      links:
+        video: https://youtu.be/1we8NadNxqU
+        poster: https://drive.google.com/file/d/1MN05koFoey5cuhuKoPGWrTHrCNL8TcQI/view?usp=sharing
+    - meeting: VSS, talk
+      year: 2022
+      title: Automatic adjustment of the neural orientation space in astigmatic vision
+      links:
+        video: https://youtu.be/iO4vFkADv6E
+    - meeting: SfN, poster
+      year: 2021
+      title: The effect of temporal expectation on motion direction representation of an occluded object
+      links:
+        video: https://www.youtube.com/watch?v=za12HqT5_gA
+    - meeting: VSS, poster
+      year: 2018
+      title: Effect of spatiotemporally changing environment on serial dependence in ensemble representations
+      links:
+        abstract: https://jov.arvojournals.org/article.aspx?articleid=2699069
+        poster: https://drive.google.com/file/d/12lPcHovDV4zPp7LffBWsmiESxxpupSz-/view?usp=sharing
+  invited:
+    - place: University of Utah (Elliot Smith's group)
+      year: 2025
+      title: Feedback control for learning
+    - place: Baylor College of Medicine (joint group)
+      year: 2024
+      title: Change of mind during spatial navigation
+    - place: Baylor College of Medicine (Benjamin Hayden's group)
+      year: 2024
+      title: To build trust in Gollum
+    - place: University of Minnesota Twin Cities (joint group)
+      year: 2022
+      title: The neural basis of state-dependent goal navigation
+
+honors:
+  - years: "2025"
+    name: Travel Award
+    from: CCN (DEI)
+    amount: "$500"
+  - years: "2024"
+    name: Early Career Award
+    from: Gordon Research Conference on Frontal Cortex
+    amount: "$500"
+  - years: 2019 to 2024
+    name: Simsan Fellowship
+    from: Sungkyunkwan University
+    amount: "$3,000"
+  - years: "2014"
+    name: Songcheon Scholarship
+    amount: "$2,600"
+  - years: 2011 to 2014
+    name: Yulgok Scholarship
+    from: Sungkyunkwan University
+    amount: "$7,400"

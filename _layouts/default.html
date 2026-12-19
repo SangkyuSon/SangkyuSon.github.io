@@ -23,7 +23,7 @@
         <div class="page__footer-copyright">&copy; 
           {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}
           (<a href="https://scholar.google.co.kr/citations?user=NYCkQZAAAAAJ&hl=ko&oi=ao">Scholar</a>,
-          <a href="mailto:ss.sangkyu.son@gmail.com">E-mail</a>) <br>
+          <a href="mailto:{{ site.data.cv.profile.email }}">E-mail</a>) <br>
           Powered by <a href="http://jekyllrb.com" rel="nofollow">Jekyll</a> <br>
           Last Updated: &nbsp; <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: '%m-%d-%Y' }}</time><br>
         </div>

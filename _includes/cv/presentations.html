@@ -1,0 +1,13 @@
+#### Conference
+
+{% for c in site.data.cv.presentations.conference %}
+{{ c.meeting }} ({{ c.year }}){% if c.award %} &nbsp;&nbsp; \* This work received "{{ c.award }}"{% endif %}<br>
+Title: {{ c.title }}.{% include cv/links.html links=c.links %}<br>
+{% endfor %}
+
+#### Invited talks
+
+{% for t in site.data.cv.presentations.invited %}
+{{ t.place }} ({{ t.year }})<br>
+Title: {{ t.title }}.<br>
+{% endfor %}

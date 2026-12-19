@@ -1,0 +1,22 @@
+#### Peer-reviewed
+
+{% for p in site.data.cv.publications.peer_reviewed %}
+{% include cv/pub.html p=p %}
+{% endfor %}
+
+***
+
+#### Pre-prints
+
+{% for p in site.data.cv.publications.preprints %}
+{% include cv/pub.html p=p %}
+{% endfor %}
+{% if include.thesis %}
+***
+
+#### Thesis
+
+{% for p in site.data.cv.publications.thesis %}
+{% include cv/pub.html p=p %}
+{% endfor %}
+{% endif %}
